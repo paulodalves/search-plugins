@@ -17,6 +17,7 @@ concurrency:
 jobs:
   deploy:
     name: Deploy wiki
+    if: github.repository == 'qbittorrent/search-plugins'
     runs-on: ubuntu-slim
     permissions:
       contents: write
